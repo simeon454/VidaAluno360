@@ -24,7 +24,7 @@ public class AlunoService {
 
     public AlunoEntity buscarPorId(Long id) {
         return repository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Usuário não encontrado"));
+                .orElseThrow(() -> new RuntimeException("Aluno não encontrado"));
     }
 
     public AlunoEntity atualizar(Long id, AlunoEntity aluno) {

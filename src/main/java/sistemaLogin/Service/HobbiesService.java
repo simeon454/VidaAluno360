@@ -24,7 +24,7 @@ public class HobbiesService {
 
     public HobbiesEntity buscarPorId(Long id) {
         return repository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Usuário não encontrado"));
+                .orElseThrow(() -> new RuntimeException("Hobbie não encontrado"));
     }
 
     public HobbiesEntity atualizar(Long id, HobbiesEntity hobbies) {

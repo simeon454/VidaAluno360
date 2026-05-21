@@ -24,7 +24,7 @@ public class MetasService {
 
     public MetasEntity buscarPorId(Long id) {
         return repository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Usuário não encontrado"));
+                .orElseThrow(() -> new RuntimeException("Metas não encontrada"));
     }
 
     public MetasEntity atualizar(Long id, MetasEntity metas) {

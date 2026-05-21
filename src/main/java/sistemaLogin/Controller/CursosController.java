@@ -1,15 +1,19 @@
 package sistemaLogin.Controller;
 
 import java.util.List;
-
 import org.springframework.web.bind.annotation.*;
-
 import lombok.RequiredArgsConstructor;
 import sistemaLogin.Entity.CursosEntity;
 import sistemaLogin.Service.CursosService;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/alunos")
+@RequestMapping("/cursos")
 @RequiredArgsConstructor
 @CrossOrigin("*")
 public class CursosController {
@@ -47,6 +51,6 @@ public class CursosController {
 
         service.deletar(id);
 
-        return "Aluno deletado com sucesso";
+        return "Curso deletado com sucesso";
     }
 }

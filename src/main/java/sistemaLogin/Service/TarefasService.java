@@ -24,7 +24,7 @@ public class TarefasService {
 
     public TarefasEntity buscarPorId(Long id) {
         return repository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Tarefas não encontrada"));
+                .orElseThrow(() -> new RuntimeException("Tarefa não encontrada"));
     }
 
     public TarefasEntity atualizar(Long id, TarefasEntity tarefas) {
